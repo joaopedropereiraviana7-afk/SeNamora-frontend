@@ -1,6 +1,5 @@
-/* ==========================================================================
-   script.js — Interatividade e Renderização Dinâmica do SeNamora
-   ========================================================================== */
+
+
 
 const $ = (sel, ctx = document) => ctx.querySelector(sel);
 const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
